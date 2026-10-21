@@ -1,0 +1,36 @@
+{
+  "translation": "Reina-Valera 1960",
+  "daily_verse": {
+    "book": "Filipenses",
+    "chapter": 4,
+    "verse": 13,
+    "text": "Todo lo puedo en Cristo que me fortalece.",
+    "reflection": "Confía hoy en que la gracia y el poder de Dios te sostienen en cada desafío."
+  },
+  "featured_plan": {
+    "id": 1,
+    "title": "El Nuevo Testamento en 90 Días",
+    "total_days": 90,
+    "current_day": 24,
+    "today_readings": [
+      {
+        "passage": "Mateo 15:1-20",
+        "title": "Jesús y la Tradición",
+        "duration": "5 min",
+        "completed": true
+      },
+      {
+        "passage": "Mateo 15:21-39",
+        "title": "Jesús Sana y Alimenta a Cuatro Mil",
+        "duration": "6 min",
+        "completed": false
+      },
+      {
+        "passage": "Salmos 23",
+        "title": "El Señor es mi Pastor",
+        "duration": "3 min",
+        "completed": false
+      }
+    ]
+  }
+}
