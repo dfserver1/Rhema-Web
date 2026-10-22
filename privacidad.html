@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad — Rhema</title>
+<meta name="description" content="Política de privacidad de Rhema, app de Biblia, trivia, planes y oración.">
+<style>
+  :root{
+    --navy:#101B33; --navy2:#1B2F52; --cream:#FBF7EF; --paper:#FFFFFF;
+    --gold:#C9A227; --gold2:#8B6D42; --ink:#26241F; --muted:#6B6256; --line:#E6DCCB;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    font-size:17px;line-height:1.65;}
+  a{color:var(--gold2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  header{background:linear-gradient(125deg,var(--navy2),var(--navy));color:#fff;
+    padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px}
+  .mark{width:42px;height:42px;border-radius:12px;background:var(--gold);color:var(--navy);
+    display:grid;place-items:center;font-family:Georgia,serif;font-size:26px;font-weight:700}
+  .brand strong{display:block;font-family:Georgia,serif;font-size:20px;letter-spacing:.5px}
+  .brand small{display:block;color:#D9C9A8;font-size:12px;letter-spacing:1.6px;text-transform:uppercase}
+  header a{color:#F3E7CE;font-size:14px;border:1px solid rgba(255,255,255,.25);
+    padding:8px 14px;border-radius:999px}
+  main{max-width:860px;margin:0 auto;padding:44px 22px 64px}
+  h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(34px,5vw,52px);
+    line-height:1.08;color:var(--navy);margin:0 0 10px;letter-spacing:-.5px}
+  .meta{color:var(--muted);font-size:14px;margin:0 0 30px}
+  .lead{font-size:19px;color:#3B372F;margin:0 0 30px}
+  h2{font-family:Georgia,serif;font-weight:400;color:var(--navy);font-size:27px;
+    margin:42px 0 12px;padding-top:8px;border-top:1px solid var(--line)}
+  h3{font-size:18px;color:var(--navy);margin:26px 0 8px}
+  p{margin:0 0 14px}
+  ul,ol{margin:0 0 16px;padding-left:22px}
+  li{margin:0 0 8px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;
+    padding:22px 24px;margin:22px 0;box-shadow:0 10px 30px rgba(16,27,51,.04)}
+  .card h2{border:0;margin:0 0 10px;padding:0;font-size:23px}
+  .note{border-left:3px solid var(--gold);background:#FFF9E9;padding:14px 18px;
+    border-radius:0 12px 12px 0;margin:18px 0;color:#4A4130;font-size:15.5px}
+  table{width:100%;border-collapse:collapse;margin:14px 0 22px;font-size:15px;background:#fff}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:#F4ECDD;color:var(--navy);font-weight:600}
+  .table-wrap{overflow-x:auto;border-radius:12px}
+  footer{background:var(--navy);color:#D8CCB4;padding:30px 22px;font-size:14px}
+  footer .inner{max-width:860px;margin:0 auto;display:flex;justify-content:space-between;
+    gap:18px;flex-wrap:wrap;align-items:center}
+  footer a{color:#F3E7CE}
+  .pill{display:inline-block;background:#F4ECDD;color:var(--gold2);border-radius:999px;
+    padding:4px 12px;font-size:12.5px;letter-spacing:.4px;text-transform:uppercase;margin:0 6px 8px 0}
+  @media (max-width:560px){body{font-size:16px}main{padding:30px 16px 48px}.card{padding:18px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="mark">R</div>
+    <div><strong>Rhema</strong><small>Biblia y oración</small></div>
+  </div>
+  <a href="./">Volver a la app</a>
+</header>
+
+<main>
+  <h1>Política de privacidad</h1>
+  <p class="meta">Última actualización: 21 de octubre de 2026</p>
+  <p class="lead">Rhema es una aplicación cristiana desarrollada por <strong>Omar Pajares</strong>. Esta política explica qué datos trata la app, para qué se usan y cómo puedes controlarlos.</p>
+
+  <div class="card">
+    <h2>En resumen</h2>
+    <ul>
+      <li>Puedes usar Rhema <strong>sin cuenta y sin conexión</strong>. Tus datos se guardan solo en tu dispositivo.</li>
+      <li>Si creas una cuenta, usamos <strong>Supabase</strong> para autenticarte y almacenar tu correo, tu nombre visible y lo que publiques en el muro.</li>
+      <li><strong>No mostramos anuncios, no vendemos datos y no usamos analítica de terceros.</strong></li>
+      <li>Puedes eliminar tu cuenta y tu contenido desde la app o por correo.</li>
+    </ul>
+  </div>
+
+  <h2>1. Datos que tratamos</h2>
+
+  <h3>1.1 Uso sin cuenta</h3>
+  <p>La app guarda localmente tu progreso de lectura y trivia, tus puntos, tu racha, tus peticiones y notas del diario, tus preferencias y el caché necesario para funcionar sin conexión. Estos datos <strong>no se envían a nuestros servidores</strong> y permanecen en tu dispositivo hasta que borres los datos de la app o la desinstales.</p>
+
+  <h3>1.2 Cuenta y comunidad (opcional)</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Dato</th><th>Para qué</th><th>¿Obligatorio?</th></tr></thead>
+      <tbody>
+        <tr><td>Correo electrónico</td><td>Crear la cuenta, iniciar sesión y recuperar el acceso</td><td>Sí, para usar la cuenta</td></tr>
+        <tr><td>Nombre visible</td><td>Mostrar tu autor en el muro (puede ser “Anónimo”)</td><td>Opcional</td></tr>
+        <tr><td>Peticiones, testimonios y descripciones</td><td>Publicar y mostrar el contenido en el muro</td><td>Opcional</td></tr>
+        <tr><td>Denuncias</td><td>Revisar contenido inapropiado y moderar la comunidad</td><td>Opcional</td></tr>
+        <tr><td>Intercesiones</td><td>Registrar que has orado por una petición y mostrar el contador</td><td>Opcional</td></tr>
+        <tr><td>Identificador de usuario y tokens</td><td>Mantener la sesión y aplicar las reglas de seguridad</td><td>Sí, para usar la cuenta</td></tr>
+        <tr><td>Fechas y estado de las publicaciones</td><td>Ordenar, moderar y mostrar el contenido</td><td>Sí, para usar la comunidad</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note">El contenido del muro es <strong>público para otros usuarios</strong>. No publiques información sensible (salud, dirección, teléfono, datos de menores, etc.). Puedes eliminar tus publicaciones y tu cuenta.</div>
+
+  <h3>1.3 Datos que NO tratamos</h3>
+  <p>No solicitamos ni accedemos a ubicación, contactos, cámara, micrófono, fotos, archivos, calendario, SMS, datos financieros, datos de salud, historial de navegación ni identificadores de publicidad. La app no incluye anuncios ni compras integradas.</p>
+
+  <h3>1.4 Servicios de terceros</h3>
+  <ul>
+    <li><strong>Supabase</strong> (autenticación, base de datos y funciones): aloja los datos de las cuentas y del muro. Actúa como encargado del tratamiento por nuestra cuenta. La región del proyecto se elige al crearlo.</li>
+    <li><strong>GitHub Pages</strong>: aloja la versión web de demostración. Puede registrar la dirección IP y datos técnicos de la solicitud como parte de su funcionamiento.</li>
+    <li><strong>Google Fonts</strong>: la app puede descargar tipografías desde servidores de Google. Google recibe la dirección IP y datos técnicos de la solicitud; no se usa para publicidad ni analítica.</li>
+    <li><strong>Notificaciones</strong>: los recordatorios son locales (Android/iOS) y no se envían a un servidor.</li>
+  </ul>
+  <p>No vendemos, alquilamos ni cedemos tus datos a terceros con fines publicitarios.</p>
+
+  <h2>2. Finalidades y bases legales</h2>
+  <ul>
+    <li><strong>Ejecutar el servicio</strong> (Biblia, trivia, planes, diario): ejecución del contrato o consentimiento.</li>
+    <li><strong>Cuenta y comunidad</strong>: ejecución del contrato y consentimiento al publicar.</li>
+    <li><strong>Seguridad y moderación</strong>: interés legítimo en mantener una comunidad segura y cumplir obligaciones legales.</li>
+    <li><strong>Soporte</strong>: consentimiento o interés legítimo en responder a tu solicitud.</li>
+  </ul>
+
+  <h2>3. Conservación</h2>
+  <ul>
+    <li>Cuenta y contenido: hasta que elimines la cuenta o el contenido.</li>
+    <li>Denuncias y registros de moderación: hasta 12 meses o el tiempo necesario para atender obligaciones legales.</li>
+    <li>Copias de seguridad del proveedor: hasta 30 días.</li>
+    <li>Datos locales: hasta que borres los datos de la app o la desinstales.</li>
+  </ul>
+
+  <h2>4. Destinatarios y transferencias</h2>
+  <p>Los datos pueden ser tratados por Supabase y sus proveedores de infraestructura, GitHub Pages (demo web), Google Fonts (tipografías) y autoridades públicas cuando la ley lo exija. Estos proveedores pueden procesar datos fuera de tu país y aplican sus propias garantías contractuales y técnicas. No transferimos datos a anunciantes.</p>
+
+  <h2>5. Seguridad</h2>
+  <p>Usamos HTTPS para las comunicaciones, reglas de seguridad a nivel de fila (RLS) en la base de datos y acceso restringido a las claves administrativas. Ningún sistema es 100&nbsp;% seguro; si detectas un problema, escríbenos.</p>
+
+  <h2>6. Tus derechos</h2>
+  <p>Puedes solicitar acceso, rectificación, supresión, oposición, limitación o portabilidad de tus datos, y retirar tu consentimiento.</p>
+  <ul>
+    <li><strong>Desde la app:</strong> Perfil → Cuenta y sincronización → Eliminar cuenta.</li>
+    <li><strong>Por correo:</strong> <a href="mailto:omarpajares123@outlook.com?subject=Privacidad%20Rhema">omarpajares123@outlook.com</a>, indicando el correo de tu cuenta.</li>
+    <li><strong>Página de eliminación:</strong> <a href="./eliminar-cuenta.html">eliminar-cuenta.html</a></li>
+  </ul>
+  <p>Responderemos en un plazo máximo de 30 días. También puedes presentar una reclamación ante la autoridad de protección de datos de tu país.</p>
+
+  <h2>7. Menores</h2>
+  <p>Rhema no está dirigida a menores de 13 años. No creamos cuentas para menores ni recopilamos conscientemente sus datos. Si detectamos una cuenta de un menor, la eliminaremos. Los padres o tutores pueden contactarnos para solicitar la eliminación.</p>
+
+  <h2>8. Cambios</h2>
+  <p>Podemos actualizar esta política para reflejar cambios en la app o en la ley. Publicaremos la versión vigente en esta URL y actualizaremos la fecha. Si el cambio es importante, lo avisaremos en la app.</p>
+
+  <h2>9. Contacto</h2>
+  <p><strong>Responsable:</strong> Omar Pajares<br>
+  <strong>Correo:</strong> <a href="mailto:omarpajares123@outlook.com">omarpajares123@outlook.com</a><br>
+  <strong>App:</strong> Rhema — Biblia y Oración (<code>app.rhema.rhema</code>)</p>
+  <p>Para asuntos legales o de privacidad, escribe al correo indicado con el asunto “Privacidad Rhema”.</p>
+</main>
+
+<footer>
+  <div class="inner">
+    <div>© 2026 Rhema · Omar Pajares</div>
+    <div><a href="./">Abrir la app</a> · <a href="./eliminar-cuenta.html">Eliminar cuenta</a> · <a href="./normas-comunidad.html">Normas de comunidad</a></div>
+  </div>
+</footer>
+</body>
+</html>
