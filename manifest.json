@@ -1,11 +1,11 @@
 {
-  "name": "Rhema — Biblia y oración",
+  "name": "Rhema — Biblia, oración y comunidad",
   "short_name": "Rhema",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#F6F0E5",
   "theme_color": "#8B6D42",
-  "description": "Lee la Biblia Reina-Valera 1909 en español. Plan de lectura, trivia y oración.",
+  "description": "Lee la Biblia Reina-Valera 1909 en español. Plan de lectura, trivia, oración y comunidad.",
   "orientation": "portrait-primary",
   "prefer_related_applications": false,
   "icons": [

@@ -18,7 +18,10 @@
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="Rhema: Biblia en español, lectura, trivia y oración.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob: https://*.supabase.co; script-src 'self' 'unsafe-eval' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://fonts.googleapis.com https://fonts.gstatic.com; worker-src 'self' blob:; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Rhema: Biblia en español, lectura, trivia, oración y comunidad.">
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
@@ -29,13 +32,55 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>Rhema — Biblia y oración</title>
+  <title>Rhema — Biblia, oración y comunidad</title>
   <meta name="theme-color" content="#8B6D42">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="manifest" href="manifest.json">
+  <style>
+    #rhema-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;
+      background:radial-gradient(circle at 50% 35%,#fffaf0 0%,#f6f0e5 45%,#e8dcc6 100%);
+      color:#101b33;font-family:Georgia,'Times New Roman',serif;text-align:center;
+      transition:opacity .35s ease,visibility .35s ease}
+    #rhema-splash.hidden{opacity:0;visibility:hidden;pointer-events:none}
+    .rhema-splash-inner{padding:28px;max-width:420px}
+    .rhema-splash-logo{width:96px;height:96px;border-radius:26px;box-shadow:0 18px 45px rgba(16,27,51,.18);
+      background:#fff;padding:10px}
+    .rhema-splash-title{margin:20px 0 6px;font-size:34px;letter-spacing:.5px;color:#101b33}
+    .rhema-splash-sub{margin:0 0 18px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+      font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#8b6d42}
+    .rhema-splash-verse{margin:0;font-size:15px;line-height:1.55;color:#4a4130;font-style:italic}
+    .rhema-splash-ref{margin-top:8px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+      font-size:12px;letter-spacing:1px;color:#8b6d42}
+    .rhema-splash-bar{width:120px;height:3px;margin:22px auto 0;border-radius:999px;background:#e6dccb;overflow:hidden}
+    .rhema-splash-bar span{display:block;width:45%;height:100%;background:#c9a227;border-radius:999px;
+      animation:rhema-load 1.1s ease-in-out infinite alternate}
+    @keyframes rhema-load{from{transform:translateX(-20%)}to{transform:translateX(150%)}}
+  </style>
 </head>
 <body>
+  <div id="rhema-splash" role="status" aria-label="Cargando Rhema">
+    <div class="rhema-splash-inner">
+      <img class="rhema-splash-logo" src="icons/Icon-192.png" alt="Rhema">
+      <h1 class="rhema-splash-title">Rhema</h1>
+      <p class="rhema-splash-sub">La Palabra viva</p>
+      <p class="rhema-splash-verse">“Lámpara es a mis pies tu palabra, y lumbrera a mi camino.”</p>
+      <p class="rhema-splash-ref">SALMOS 119:105 · RV1909</p>
+      <div class="rhema-splash-bar"><span></span></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var splash = document.getElementById('rhema-splash');
+      function hideSplash() {
+        if (!splash || splash.classList.contains('hidden')) return;
+        splash.classList.add('hidden');
+        window.setTimeout(function () { if (splash.parentNode) splash.parentNode.removeChild(splash); }, 450);
+      }
+      window.addEventListener('flutter-first-frame', hideSplash);
+      window.setTimeout(hideSplash, 12000);
+    })();
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader

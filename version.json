@@ -1,1 +1,11 @@
-{"app_name":"rhema","version":"1.0.0","build_number":"1","package_name":"rhema"}
+{
+  "app_name": "rhema",
+  "version": "1.0.0",
+  "build_number": "1",
+  "package_name": "app.rhema.rhema",
+  "download_url": "https://dfserver1.github.io/Rhema-Web/download/app-release.apk",
+  "checksum_url": "https://dfserver1.github.io/Rhema-Web/download/SHA256SUMS.txt",
+  "apk_sha256": "4C05BFFF8C0D6C39F0A80B2088870FC4D21F221E5FF0F6BCFDF7CD27C158A699",
+  "aab_sha256": "66D5FA58BBEDE37CF6F04AE7F41439F2C64BD3D5AD5A81A43E2D2755BA472637",
+  "message": "Nueva versión de Rhema disponible."
+}
