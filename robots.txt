@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /download/
+Disallow: /auth-config.js
+Disallow: /app/flutter_service_worker.js
+
+Sitemap: https://dfserver1.github.io/Rhema-Web/sitemap.xml

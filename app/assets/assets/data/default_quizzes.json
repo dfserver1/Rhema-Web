@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "category": "Personajes Bíblicos",
+    "question": "¿Quién fue tragado por un gran pez tras desobedecer a Dios?",
+    "reference": "Jonás 1:17",
+    "explanation": "Dios preparó un gran pez que se tragó a Jonás por tres días y tres noches.",
+    "options": ["Moisés", "Jonás", "Elías", "Pedro"],
+    "correct_index": 1,
+    "points": 10
+  },
+  {
+    "id": 2,
+    "category": "Antiguo Testamento",
+    "question": "¿Cuántos días y noches llovió durante el diluvio en los tiempos de Noé?",
+    "reference": "Génesis 7:12",
+    "explanation": "Hubo lluvia sobre la faz de la tierra cuarenta días y cuarenta noches.",
+    "options": ["7 días", "30 días", "40 días y 40 noches", "100 días"],
+    "correct_index": 2,
+    "points": 10
+  },
+  {
+    "id": 3,
+    "category": "Nuevo Testamento",
+    "question": "¿En qué ciudad nació Jesús?",
+    "reference": "Mateo 2:1",
+    "explanation": "Jesús nació en Belén de Judea en los días del rey Herodes.",
+    "options": ["Nazaret", "Jerusalén", "Belén", "Capernaúm"],
+    "correct_index": 2,
+    "points": 10
+  },
+  {
+    "id": 4,
+    "category": "Versículos Famosos",
+    "question": "¿Qué salmo comienza diciendo: 'El Señor es mi pastor, nada me faltará'?",
+    "reference": "Salmos 23:1",
+    "explanation": "El Salmo 23 es el cántico de confianza en el Buen Pastor escrito por David.",
+    "options": ["Salmo 91", "Salmo 23", "Salmo 119", "Salmo 1"],
+    "correct_index": 1,
+    "points": 15
+  }
+]
