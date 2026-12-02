@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; base-uri 'self'; form-action 'self'; frame-ancestors 'none';">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Eliminar tu cuenta — Rhema</title>
 <meta name="description" content="Cómo eliminar tu cuenta y tus datos en Rhema.">
 <style>
@@ -53,7 +56,7 @@
       <li>Entra en <strong>Cuenta y sincronización</strong>.</li>
       <li>Pulsa <strong>Eliminar cuenta</strong> y confirma.</li>
     </ol>
-    <p>La app llama a una función segura del servidor que elimina tu usuario y, por las relaciones configuradas, tus peticiones, intercesiones y denuncias.</p>
+    <p>La app llama a una función segura del servidor que elimina tu usuario y, por las relaciones configuradas, tus peticiones, comentarios, intercesiones, denuncias y estado de sincronización.</p>
   </div>
 
   <div class="card">
@@ -68,7 +71,7 @@
   <ul>
     <li>Tu cuenta de autenticación y tu correo electrónico.</li>
     <li>Tu nombre visible y tu perfil.</li>
-    <li>Tus peticiones, testimonios, intercesiones y denuncias asociadas.</li>
+    <li>Tus peticiones, testimonios, comentarios, intercesiones, denuncias y estado de sincronización asociados.</li>
   </ul>
 
   <h2>Qué puede conservarse temporalmente</h2>
@@ -79,6 +82,26 @@
   </ul>
 
   <div class="note"><strong>Datos locales:</strong> el progreso, el diario privado y las preferencias se guardan en tu dispositivo. Para borrarlos, elimina los datos de la app desde los ajustes de Android o desinstálala. Eliminar la cuenta no borra automáticamente esos datos locales.</div>
+
+  <div class="card">
+    <h2 style="border:0;margin:0 0 10px;padding:0">Borrar datos de este navegador</h2>
+    <p>Si usaste la versión web en un equipo compartido, puedes borrar el almacenamiento local y la caché de este sitio. No elimina tu cuenta de Supabase; para eso usa la opción 1 o 2.</p>
+    <button id="purge-local" class="button" type="button" style="border:0;cursor:pointer;font:inherit">Borrar datos locales de este navegador</button>
+    <p id="purge-status" role="status" style="margin-top:12px;color:var(--muted)"></p>
+    <script>
+      document.getElementById('purge-local').addEventListener('click', function () {
+        try { localStorage.clear(); sessionStorage.clear(); } catch (e) {}
+        var done = function () {
+          document.getElementById('purge-status').textContent = 'Datos locales borrados. Recarga la página para empezar de nuevo.';
+        };
+        if ('caches' in window) {
+          caches.keys().then(function (keys) {
+            return Promise.all(keys.map(function (key) { return caches.delete(key); }));
+          }).then(done).catch(done);
+        } else { done(); }
+      });
+    </script>
+  </div>
 
   <h2>Más información</h2>
   <p>Consulta la <a href="./privacidad.html">política de privacidad</a> y las <a href="./normas-comunidad.html">normas de la comunidad</a>. Para cualquier duda, escribe a <a href="mailto:omarpajares123@outlook.com">omarpajares123@outlook.com</a>.</p>

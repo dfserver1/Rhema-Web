@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; base-uri 'self'; form-action 'self'; frame-ancestors 'none';">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Política de privacidad — Rhema</title>
 <meta name="description" content="Política de privacidad de Rhema, app de Biblia, trivia, planes y oración.">
 <style>
@@ -66,14 +69,14 @@
 
 <main>
   <h1>Política de privacidad</h1>
-  <p class="meta">Última actualización: 21 de octubre de 2026</p>
+  <p class="meta">Última actualización: 2 de diciembre de 2026</p>
   <p class="lead">Rhema es una aplicación cristiana desarrollada por <strong>Omar Pajares</strong>. Esta política explica qué datos trata la app, para qué se usan y cómo puedes controlarlos.</p>
 
   <div class="card">
     <h2>En resumen</h2>
     <ul>
       <li>Puedes usar Rhema <strong>sin cuenta y sin conexión</strong>. Tus datos se guardan solo en tu dispositivo.</li>
-      <li>Si creas una cuenta, usamos <strong>Supabase</strong> para autenticarte y almacenar tu correo, tu nombre visible y lo que publiques en el muro.</li>
+      <li>Si creas una cuenta, usamos <strong>Supabase</strong> para autenticarte y almacenar tu correo, tu nombre visible, lo que publiques en el muro y, si lo activas, tu progreso sincronizado.</li>
       <li><strong>No mostramos anuncios, no vendemos datos y no usamos analítica de terceros.</strong></li>
       <li>Puedes eliminar tu cuenta y tu contenido desde la app o por correo.</li>
     </ul>
@@ -83,6 +86,7 @@
 
   <h3>1.1 Uso sin cuenta</h3>
   <p>La app guarda localmente tu progreso de lectura y trivia, tus puntos, tu racha, tus peticiones y notas del diario, tus preferencias y el caché necesario para funcionar sin conexión. Estos datos <strong>no se envían a nuestros servidores</strong> y permanecen en tu dispositivo hasta que borres los datos de la app o la desinstales.</p>
+  <div class="note"><strong>Versión web:</strong> en un navegador, el diario privado se guarda en el almacenamiento local del sitio. Si usas un equipo público o compartido, borra los datos del navegador al terminar. Para confidencialidad estricta, usa la app Android.</div>
 
   <h3>1.2 Cuenta y comunidad (opcional)</h3>
   <div class="table-wrap">
@@ -92,17 +96,22 @@
         <tr><td>Correo electrónico</td><td>Crear la cuenta, iniciar sesión y recuperar el acceso</td><td>Sí, para usar la cuenta</td></tr>
         <tr><td>Nombre visible</td><td>Mostrar tu autor en el muro (puede ser “Anónimo”)</td><td>Opcional</td></tr>
         <tr><td>Peticiones, testimonios y descripciones</td><td>Publicar y mostrar el contenido en el muro</td><td>Opcional</td></tr>
+        <tr><td>Comentarios</td><td>Mostrar tu comentario y nombre visible en el muro</td><td>Opcional</td></tr>
         <tr><td>Denuncias</td><td>Revisar contenido inapropiado y moderar la comunidad</td><td>Opcional</td></tr>
         <tr><td>Intercesiones</td><td>Registrar que has orado por una petición y mostrar el contador</td><td>Opcional</td></tr>
         <tr><td>Identificador de usuario y tokens</td><td>Mantener la sesión y aplicar las reglas de seguridad</td><td>Sí, para usar la cuenta</td></tr>
         <tr><td>Fechas y estado de las publicaciones</td><td>Ordenar, moderar y mostrar el contenido</td><td>Sí, para usar la comunidad</td></tr>
+        <tr><td>Progreso, racha, puntos y preferencias</td><td>Sincronizar tu progreso entre dispositivos</td><td>Opcional; solo con cuenta y al sincronizar</td></tr>
       </tbody>
     </table>
   </div>
-  <div class="note">El contenido del muro es <strong>público para otros usuarios</strong>. No publiques información sensible (salud, dirección, teléfono, datos de menores, etc.). Puedes eliminar tus publicaciones y tu cuenta.</div>
+  <div class="note">El contenido del muro y los comentarios son <strong>visibles para otros usuarios con sesión iniciada</strong>. No publiques información sensible (salud, dirección, teléfono, datos de menores, etc.). Puedes eliminar tus publicaciones y tu cuenta. El diario privado cifrado no se sincroniza en la nube.</div>
+
+  <h3>1.2.1 Reporta un bug</h3>
+  <p>Si usas <strong>Reporta un bug</strong>, puedes enviar una descripción, la versión de la app y, opcionalmente, una captura de pantalla. La captura se guarda en un bucket privado y solo se usa para diagnosticar el problema. No se publica en la comunidad. No incluyas datos sensibles en la descripción ni en la captura.</p>
 
   <h3>1.3 Datos que NO tratamos</h3>
-  <p>No solicitamos ni accedemos a ubicación, contactos, cámara, micrófono, fotos, archivos, calendario, SMS, datos financieros, datos de salud, historial de navegación ni identificadores de publicidad. La app no incluye anuncios ni compras integradas.</p>
+  <p>No solicitamos ni accedemos a ubicación, contactos, cámara, micrófono, calendario, SMS, datos financieros, datos de salud, historial de navegación ni identificadores de publicidad. La app no incluye anuncios ni compras integradas. Solo accedemos a una imagen si tú eliges adjuntar una captura en <strong>Reporta un bug</strong>; esa captura es opcional y se guarda en un bucket privado.</p>
 
   <h3>1.4 Servicios de terceros</h3>
   <ul>
@@ -117,6 +126,8 @@
   <ul>
     <li><strong>Ejecutar el servicio</strong> (Biblia, trivia, planes, diario): ejecución del contrato o consentimiento.</li>
     <li><strong>Cuenta y comunidad</strong>: ejecución del contrato y consentimiento al publicar.</li>
+    <li><strong>Sincronización</strong>: consentimiento al activar la cuenta y pulsar “Sincronizar ahora”.</li>
+    <li><strong>Reportes de bug</strong>: consentimiento al enviar el formulario y la captura opcional.</li>
     <li><strong>Seguridad y moderación</strong>: interés legítimo en mantener una comunidad segura y cumplir obligaciones legales.</li>
     <li><strong>Soporte</strong>: consentimiento o interés legítimo en responder a tu solicitud.</li>
   </ul>
@@ -125,6 +136,7 @@
   <ul>
     <li>Cuenta y contenido: hasta que elimines la cuenta o el contenido.</li>
     <li>Denuncias y registros de moderación: hasta 12 meses o el tiempo necesario para atender obligaciones legales.</li>
+    <li>Reportes de bug y capturas: hasta 12 meses o hasta resolver el problema.</li>
     <li>Copias de seguridad del proveedor: hasta 30 días.</li>
     <li>Datos locales: hasta que borres los datos de la app o la desinstales.</li>
   </ul>
